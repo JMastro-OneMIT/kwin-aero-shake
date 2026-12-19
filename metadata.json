@@ -1,0 +1,12 @@
+{
+  "KPackageStructure": "KWin/Script",
+  "KPlugin": {
+    "Id": "aero-shake",
+    "Name": "Aero Shake",
+    "Description": "Shake a window to slide other windows down and minimize them; shake again to slide them back up",
+    "Version": "0.2.0"
+  },
+  "X-Plasma-API": "declarativescript",
+  "X-Plasma-MainScript": "ui/main.qml",
+  "X-KWin-Script-Config": false
+}
